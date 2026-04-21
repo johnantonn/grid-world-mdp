@@ -1,6 +1,12 @@
 # grid-world-mdp
 A rational grid world agent formulated as a Markov Decision Process
 
+> **Status:** Personal / university coursework archive — **not actively maintained**. Dependencies and tooling may be outdated.
+
+## How to run
+
+Use **Python 3** as in the original KU Leuven environment. Run the MDP / policy-iteration script or notebook supplied in the repository (see file layout); install only what those files import (typically NumPy / standard library).
+
 ## Description
 
 The world consists of a 3x5 grid where a rational agent undertakes the task to gather resources by moving one block at a time, in any of the four directions in the grid (north, east, south, west). The agent will only be able to walk into the intended direction 80% of the time, and to either left or right of its original position with an equal probability of 10%. The agent stays in the same position when it bumps into a boundary wall. There are several types of resources and hazards in the grid world. The agent can assign reward values to certain goal states, such as being on a block to collect iron (a common resource), collect diamonds (a rare resource), fall into a pit (damages the agent) or stand in lava (kills the agent). Resources and hazards are modeled as goal states in this MDP.
